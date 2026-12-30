@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://ema-x-solution.github.io/emax-preview-7f3c2
+Sitemap: https://ema-x-solution.github.io/emax-preview-7f3c2/sitemap.xml
