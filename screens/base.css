@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap');
 *{margin:0;padding:0;box-sizing:border-box;-webkit-font-smoothing:antialiased}
-html,body{width:393px;height:852px;overflow:hidden}
-body{zoom:3}
+html{width:1179px;height:2556px;overflow:hidden}
+body{width:393px;height:852px;overflow:hidden;zoom:3}
 body{font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;background:#f4f6fa;direction:rtl}
 .screen{position:relative;width:393px;height:852px;overflow:hidden;background:#f4f6fa}
 .status{position:absolute;top:0;left:0;right:0;height:54px;display:flex;align-items:center;justify-content:space-between;padding:0 26px;font-size:15px;font-weight:600;color:#0d1520;z-index:6}
