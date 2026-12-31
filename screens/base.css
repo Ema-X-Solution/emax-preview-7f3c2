@@ -1,6 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap');
 *{margin:0;padding:0;box-sizing:border-box;-webkit-font-smoothing:antialiased}
 html,body{width:393px;height:852px;overflow:hidden}
+body{zoom:3}
 body{font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;background:#f4f6fa;direction:rtl}
 .screen{position:relative;width:393px;height:852px;overflow:hidden;background:#f4f6fa}
 .status{position:absolute;top:0;left:0;right:0;height:54px;display:flex;align-items:center;justify-content:space-between;padding:0 26px;font-size:15px;font-weight:600;color:#0d1520;z-index:6}
@@ -39,3 +40,17 @@ body{font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;background:#f4f6fa;
 .tab.on{color:#0d1520}
 .fab{width:54px;height:54px;border-radius:19px;margin-top:-22px;display:flex;align-items:center;justify-content:center;color:#fff;box-shadow:0 8px 18px rgba(16,32,64,.22)}
 .badge{position:absolute;top:-4px;left:-6px;min-width:16px;height:16px;border-radius:99px;background:#e5484d;color:#fff;font-size:9px;font-weight:700;display:flex;align-items:center;justify-content:center;padding:0 4px}
+.stats{display:flex;gap:10px;margin:14px 22px 0}
+.stat{flex:1;background:#fff;border-radius:16px;padding:11px 12px;box-shadow:0 3px 10px rgba(16,32,64,.06)}
+.stat .k{font-size:16px;font-weight:700;color:#0d1520}
+.stat .v{font-size:10px;color:#7b8794;margin-top:2px;font-weight:500}
+.track{margin:12px 22px 0;background:#fff;border-radius:18px;padding:14px;box-shadow:0 3px 10px rgba(16,32,64,.06)}
+.track .th{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.track .th b{font-size:12.5px;color:#0d1520}
+.track .th span{font-size:10.5px;color:#7b8794}
+.line{position:relative;height:3px;border-radius:3px;background:#e9eef5}
+.line i{position:absolute;inset-inline-start:0;top:0;height:3px;border-radius:3px;display:block}
+.dots{display:flex;justify-content:space-between;margin-top:-6px}
+.dot{width:11px;height:11px;border-radius:50%;background:#fff;border:2px solid #dfe6ef}
+.dot.f{background:#fff}
+.dlabels{display:flex;justify-content:space-between;margin-top:8px;font-size:9.5px;color:#7b8794}
